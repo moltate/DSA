@@ -2,9 +2,7 @@
 class Solution {
     int[] parent;
     public int find(int x) {
-        if (parent[x] != x)
-            parent[x] = find(parent[x]);
-
+        if (parent[x] != x) parent[x] = find(parent[x]);
         return parent[x];
     }
     public String smallestStringWithSwaps(String s, List<List<Integer>> pairs) {
