@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/moltate/DSA/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/moltate/DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0152-maximum-product-subarray](https://github.com/moltate/DSA/tree/master/0152-maximum-product-subarray) |
+| [0164-maximum-gap](https://github.com/moltate/DSA/tree/master/0164-maximum-gap) |
 | [0204-count-primes](https://github.com/moltate/DSA/tree/master/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/moltate/DSA/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/moltate/DSA/tree/master/0268-missing-number) |
@@ -417,6 +418,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/moltate/DSA/tree/master/0148-sort-list) |
+| [0164-maximum-gap](https://github.com/moltate/DSA/tree/master/0164-maximum-gap) |
 | [0217-contains-duplicate](https://github.com/moltate/DSA/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/moltate/DSA/tree/master/0268-missing-number) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/moltate/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -612,4 +614,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/moltate/DSA/tree/master/1201-ugly-number-iii) |
+## Bucket Sort
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/moltate/DSA/tree/master/0164-maximum-gap) |
+## Radix Sort
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/moltate/DSA/tree/master/0164-maximum-gap) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/moltate/DSA/tree/master/0164-maximum-gap) |
 <!---LeetCode Topics End-->
