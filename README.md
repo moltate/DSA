@@ -310,6 +310,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1021-remove-outermost-parentheses](https://github.com/moltate/DSA/tree/master/1021-remove-outermost-parentheses) |
 | [1188-brace-expansion-ii](https://github.com/moltate/DSA/tree/master/1188-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/moltate/DSA/tree/master/1202-smallest-string-with-swaps) |
+| [1844-replace-all-digits-with-characters](https://github.com/moltate/DSA/tree/master/1844-replace-all-digits-with-characters) |
 | [2039-sum-game](https://github.com/moltate/DSA/tree/master/2039-sum-game) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/moltate/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/moltate/DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
