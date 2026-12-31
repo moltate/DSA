@@ -660,6 +660,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [1791-find-center-of-star-graph](https://github.com/moltate/DSA/tree/master/1791-find-center-of-star-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/moltate/DSA/tree/master/2076-process-restricted-friend-requests) |
 ## Least Common Multiple
 |  |
