@@ -533,6 +533,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0069-sqrtx](https://github.com/moltate/DSA/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/moltate/DSA/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/moltate/DSA/tree/master/0278-first-bad-version) |
 | [0400-nth-digit](https://github.com/moltate/DSA/tree/master/0400-nth-digit) |
 | [0441-arranging-coins](https://github.com/moltate/DSA/tree/master/0441-arranging-coins) |
 | [0633-sum-of-square-numbers](https://github.com/moltate/DSA/tree/master/0633-sum-of-square-numbers) |
@@ -694,4 +695,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0324-wiggle-sort-ii](https://github.com/moltate/DSA/tree/master/0324-wiggle-sort-ii) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/moltate/DSA/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
